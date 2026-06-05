@@ -513,16 +513,16 @@ function App() {
         </div>
         <div className="entry-inputs">
           <label>
-            Notes
-            <input value={note} onChange={(event) => setNote(event.target.value)} placeholder="Add note (optional)" />
-          </label>
-          <label>
             Location
             <input value={location} onChange={(event) => setLocation(event.target.value)} placeholder="Where?" />
           </label>
           <label>
             Duration
             <input value={duration} onChange={(event) => setDuration(event.target.value)} placeholder="e.g. 15 min" />
+          </label>
+          <label>
+            Notes
+            <input value={note} onChange={(event) => setNote(event.target.value)} placeholder="Add note (optional)" />
           </label>
         </div>
       </section>
